@@ -29,12 +29,12 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/policyrails/infrarails.git"
+    "url": "git+https://github.com/infrarails/infrarails.git"
   },
   "bugs": {
-    "url": "https://github.com/policyrails/infrarails/issues"
+    "url": "https://github.com/infrarails/infrarails/issues"
   },
-  "homepage": "https://github.com/policyrails/infrarails#readme",
+  "homepage": "https://github.com/infrarails/infrarails#readme",
   "publishConfig": {
     "access": "public",
     "provenance": true

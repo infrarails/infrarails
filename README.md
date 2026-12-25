@@ -247,7 +247,7 @@ npm uninstall -g infrarails                     # remove
 Or from source if you want to track `main` or modify rules locally:
 
 ```bash
-git clone https://github.com/policyrails/infrarails.git
+git clone https://github.com/infrarails/infrarails.git
 cd infrarails
 npm install && npm run build && npm link        # exposes the local build as `infrarails`
 ```
