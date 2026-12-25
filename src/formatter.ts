@@ -252,7 +252,7 @@ const SARIF_SCHEMA =
   'https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json';
 const SARIF_VERSION = '2.1.0';
 const TOOL_NAME = 'infrarails';
-const TOOL_INFO_URI = 'https://github.com/policyrails/infrarails';
+const TOOL_INFO_URI = 'https://github.com/infrarails/infrarails';
 
 type SarifLevel = 'none' | 'note' | 'warning' | 'error';
 type SarifKind = 'pass' | 'fail' | 'review' | 'notApplicable' | 'informational';
